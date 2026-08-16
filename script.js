@@ -42,6 +42,9 @@
 
 // Music catalog data + render
 var CATALOG = [
+  { title: "Elazion – Sanctuary", img: "35-sanctuary", url: "https://enormousvision.lnk.to/Sanctuary" },
+  { title: "Elazion & Zextone – Even", img: "36-even", url: "https://open.spotify.com/track/1tOnsOtPQpr9QxKpsSH2Vz" },
+  { title: "Elazion, Roamy & Okafuwa – Bad Influence", img: "37-bad-influence", url: "https://vyd.co/ElazionRoamyOkafuwa_BadInfluence" },
   { title: "Elazion & Maui Sam – Feel the Pressure", img: "01-feel-the-pressure", url: "https://ffm.to/feel-the-pressure" },
   { title: "Elazion – Falling For You Again", img: "02-falling-for-you-again", url: "https://sirupmusic.lnk.to/FallingForYouAgain" },
   { title: "Elazion – Oh My Love", img: "03-oh-my-love", url: "https://enormouschills.lnk.to/OhMyLove" },
@@ -75,10 +78,7 @@ var CATALOG = [
   { title: "Elazion – Voyager", img: "31-voyager", url: "https://smarturl.it/jkq1nb" },
   { title: "Elazion – Something About You", img: "32-something-about-you", url: "https://soundcloud.com/elazionmusic/something-about-you" },
   { title: "aThousandKings & Elazion – Prophecy", img: "33-prophecy", url: "https://soundcloud.com/athousandkings/athousandkings-x-elazion-prophecy" },
-  { title: "Elazion – All Eyes On Me", img: "34-all-eyes-on-me", url: "https://hyperurl.co/13xgmo" },
-  { title: "Elazion – Sanctuary", img: "35-sanctuary", url: "https://enormousvision.lnk.to/Sanctuary" },
-  { title: "Elazion & Zextone – Even", img: "36-even", url: "https://open.spotify.com/track/1tOnsOtPQpr9QxKpsSH2Vz" },
-  { title: "Elazion, Roamy & Okafuwa – Bad Influence", img: "37-bad-influence", url: "https://vyd.co/ElazionRoamyOkafuwa_BadInfluence" }
+  { title: "Elazion – All Eyes On Me", img: "34-all-eyes-on-me", url: "https://hyperurl.co/13xgmo" }
 ];
 
 (function () {
