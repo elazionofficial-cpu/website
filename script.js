@@ -61,7 +61,7 @@ var CATALOG = [
   { title: "Maui Sam & Elazion – Leave This Place", img: "11-leave-this-place", url: "https://found.ee/elazionmauisam_leavethisplace" },
   { title: "Elazion & Brent Betit – Sugar We're Going Down", img: "12-sugar-were-going-down", url: "https://open.spotify.com/track/5xAcDIpJtRwF9n225KFAKA?si=2ce311d1d49f4ab0" },
   { title: "Elazion & Brent Betit – Overdose", img: "13-overdose", url: "https://open.spotify.com/track/2Ig9j0LrB5eYmX0HWEer9S?si=093510eeb9134d51" },
-  { title: "Nicholas Jay, Elazion & Dread MC – Silent", img: "14-silent", url: "https://fanlink.to/NJ-Silent" },
+  { title: "Nicholas Jay, Elazion & Dread MC – Silent", img: "14-silent", url: "https://open.spotify.com/track/1ECRwp7Q36ZgY35c6E96wh?si=bf09a97b368e4267" },
   { title: "Elazion – Lost EP", img: "15-lost-ep", url: "https://ffm.to/elazion-lost" },
   { title: "Elazion – Strong Enough", img: "16-strong-enough", url: "https://fanlink.to/strong-enough" },
   { title: "Elazion – Wild and Free", img: "17-wild-and-free", url: "https://fanlink.to/WildAndFree" },
