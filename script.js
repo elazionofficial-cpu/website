@@ -42,9 +42,9 @@
 
 // Music catalog data + render
 var CATALOG = [
-  { title: "Elazion & Maui Sam – Nothing Back", img: "38-nothing-back.jpg", url: "https://open.spotify.com/track/3Yz3cund1Nsw3KE1D0ZnBP?si=6311c72f2d734686" },
-  { title: "Pineo & Loeb x Elazion x Britt – Too Close", img: "39-too-close.jpg", url: "https://open.spotify.com/track/5aDN20tPitRA5rycfZpdMz?si=ed84af53d9974849" },
   { title: "Elazion – Wanna Be Where You Are", img: "40-wanna-be-where-you-are.jpg", url: "https://open.spotify.com/track/7sQygx0voDs9WaPQpAWvoG?si=d42f3d573ffd4b2e" },
+  { title: "Pineo & Loeb x Elazion x Britt – Too Close", img: "39-too-close.jpg", url: "https://open.spotify.com/track/5aDN20tPitRA5rycfZpdMz?si=ed84af53d9974849" },
+  { title: "Elazion & Maui Sam – Nothing Back", img: "38-nothing-back.jpg", url: "https://open.spotify.com/track/3Yz3cund1Nsw3KE1D0ZnBP?si=6311c72f2d734686" },
   { title: "Elazion – Sanctuary", img: "35-sanctuary", url: "https://enormousvision.lnk.to/Sanctuary" },
   { title: "Elazion & Zextone – Even", img: "36-even", url: "https://open.spotify.com/track/1tOnsOtPQpr9QxKpsSH2Vz" },
   { title: "Elazion, Roamy & Okafuwa – Bad Influence", img: "37-bad-influence", url: "https://vyd.co/ElazionRoamyOkafuwa_BadInfluence" },
