@@ -1,0 +1,23 @@
+{
+  "name": "primary",
+  "version": "1.0.0",
+  "description": "Rebuild of the Elazion artist website. Plain HTML/CSS/JS — no build step, no framework, no dependencies. Two pages: Home, Music (full catalog). No blog, no contact form (booking/promo emails only).",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/elazionofficial-cpu/website.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/elazionofficial-cpu/website/issues"
+  },
+  "homepage": "https://github.com/elazionofficial-cpu/website#readme",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}
