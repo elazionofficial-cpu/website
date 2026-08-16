@@ -75,8 +75,11 @@ over HTTPS automatically.
 
 ## Notes
 
-- The hero background is a static photo, not a video — the original site's hero video was
-  served from Squarespace's video host and couldn't be pulled down. Drop an `.mp4`/`.webm`
-  into `assets/` and swap the `<img>` in `.hero-media` for a `<video>` tag if you want it back.
+- The hero shows a static photo, not a video — the original site's hero video was served
+  from Squarespace's video host and couldn't be pulled down. Drop an `.mp4`/`.webm` into
+  `assets/` and swap the `<img>` inside `.hero-media-frame` for a `<video>` tag if you want it back.
+- Design (colors, fonts, layout) matches the live elazionmusic.com as closely as a static
+  rebuild reasonably can: white body sections, black header/footer/bio/projects bands,
+  Poppins font, and the same teal (`#1095b3`) accent used for buttons.
 - All streaming links (Spotify, Apple Music, fanlink.to, etc.) were carried over from the
   live site as of the rebuild date.
