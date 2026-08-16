@@ -253,12 +253,15 @@ h2.section-title {
 .projects-section .section-title { color: var(--text-on-dark); }
 
 .project-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 24px;
 }
 
 .project-card {
+  flex: 1 1 200px;
+  max-width: 280px;
   background: var(--bg-card-dark);
   border: 1px solid var(--border-dark);
   border-radius: 8px;
