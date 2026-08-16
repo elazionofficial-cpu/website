@@ -56,7 +56,7 @@ var CATALOG = [
   { title: "Jay Bird & Elazion ft. Okafuwa – Call On Me", img: "06-call-on-me", url: "https://gameroom.complete.me/callonme" },
   { title: "Elazion & George Sunday – One Step Closer", img: "07-one-step-closer", url: "https://gameroom.complete.me/onestepcloser" },
   { title: "Tanae – Higher (Elazion Remix)", img: "08-higher-remix", url: "https://unitedmasters.com/m/62a9d7aa5086673b7cefc555" },
-  { title: "Maui Sam & Elazion – More Than Paradise", img: "09-more-than-paradise", url: "https://lnk.fu.ga/mauisamelazion_morethanparadise" },
+  { title: "Maui Sam & Elazion – More Than Paradise", img: "09-more-than-paradise", url: "https://open.spotify.com/track/43M4lXjxNuHJfiz81XMmGq?si=917ab6ad1ab14afe" },
   { title: "Foldes & Elazion – Good With the Bad", img: "10-good-with-the-bad", url: "https://open.spotify.com/track/5U2SHRyDdAKun1GeeHUtQe?si=70d579e817384321" },
   { title: "Maui Sam & Elazion – Leave This Place", img: "11-leave-this-place", url: "https://found.ee/elazionmauisam_leavethisplace" },
   { title: "Elazion & Brent Betit – Sugar We're Going Down", img: "12-sugar-were-going-down", url: "https://fanlink.to/sugarcover" },
