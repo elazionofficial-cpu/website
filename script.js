@@ -64,7 +64,7 @@ var CATALOG = [
   { title: "Nicholas Jay, Elazion & Dread MC – Silent", img: "14-silent", url: "https://open.spotify.com/track/1ECRwp7Q36ZgY35c6E96wh?si=bf09a97b368e4267" },
   { title: "Elazion – Lost EP", img: "15-lost-ep", url: "https://ffm.to/elazion-lost" },
   { title: "Elazion – Strong Enough", img: "16-strong-enough", url: "https://open.spotify.com/track/2hjnAc8RZXgU4pKdr5hWWy?si=58028c4907e74827" },
-  { title: "Elazion – Wild and Free", img: "17-wild-and-free", url: "https://fanlink.to/WildAndFree" },
+  { title: "Elazion – Wild and Free", img: "17-wild-and-free", url: "https://open.spotify.com/track/1VMe7ExNsISy142X2fqkeW?si=8095f4585e7d46e0" },
   { title: "Elazion – Feel It Tonight", img: "18-feel-it-tonight", url: "https://fanlink.to/Elazion-Feel-It-Tonight" },
   { title: "Elazion – Wicked Game", img: "19-wicked-game", url: "https://fanlink.to/Elazion-wicked-game" },
   { title: "Elazion – Power", img: "20-power", url: "https://westwood.fanlink.to/xsvol4" },
