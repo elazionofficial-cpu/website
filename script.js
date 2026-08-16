@@ -54,7 +54,7 @@ var CATALOG = [
   { title: "Elazion & George Sunday – One Step Closer", img: "07-one-step-closer", url: "https://gameroom.complete.me/onestepcloser" },
   { title: "Tanae – Higher (Elazion Remix)", img: "08-higher-remix", url: "https://unitedmasters.com/m/62a9d7aa5086673b7cefc555" },
   { title: "Maui Sam & Elazion – More Than Paradise", img: "09-more-than-paradise", url: "https://lnk.fu.ga/mauisamelazion_morethanparadise" },
-  { title: "Foldes & Elazion – Good With the Bad", img: "10-good-with-the-bad", url: "https://lnk.fu.ga/fldeselazion_goodwiththebad" },
+  { title: "Foldes & Elazion – Good With the Bad", img: "10-good-with-the-bad", url: "https://open.spotify.com/track/5U2SHRyDdAKun1GeeHUtQe?si=70d579e817384321" },
   { title: "Maui Sam & Elazion – Leave This Place", img: "11-leave-this-place", url: "https://found.ee/elazionmauisam_leavethisplace" },
   { title: "Elazion & Brent Betit – Sugar We're Going Down", img: "12-sugar-were-going-down", url: "https://fanlink.to/sugarcover" },
   { title: "Elazion & Brent Betit – Overdose", img: "13-overdose", url: "https://open.spotify.com/track/2Ig9j0LrB5eYmX0HWEer9S?si=093510eeb9134d51" },
