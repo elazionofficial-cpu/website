@@ -54,7 +54,7 @@ var CATALOG = [
   { title: "Foldes & Elazion – Good With the Bad", img: "10-good-with-the-bad", url: "https://lnk.fu.ga/fldeselazion_goodwiththebad" },
   { title: "Maui Sam & Elazion – Leave This Place", img: "11-leave-this-place", url: "https://found.ee/elazionmauisam_leavethisplace" },
   { title: "Elazion & Brent Betit – Sugar We're Going Down", img: "12-sugar-were-going-down", url: "https://fanlink.to/sugarcover" },
-  { title: "Elazion & Brent Betit – Overdose", img: "13-overdose", url: "https://fanlink.to/_overdose" },
+  { title: "Elazion & Brent Betit – Overdose", img: "13-overdose", url: "https://open.spotify.com/track/2Ig9j0LrB5eYmX0HWEer9S?si=093510eeb9134d51" },
   { title: "Nicholas Jay, Elazion & Dread MC – Silent", img: "14-silent", url: "https://fanlink.to/NJ-Silent" },
   { title: "Elazion – Lost EP", img: "15-lost-ep", url: "https://ffm.to/elazion-lost" },
   { title: "Elazion – Strong Enough", img: "16-strong-enough", url: "https://fanlink.to/strong-enough" },
