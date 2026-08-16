@@ -384,37 +384,6 @@ h2.section-title {
 }
 .catalog-item:hover .catalog-caption { opacity: 1; }
 
-/* ---------- Resources page ---------- */
-.resources-hero {
-  padding: 72px 0 24px;
-  text-align: center;
-}
-.resources-hero h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); margin-bottom: 14px; }
-.resources-hero p { color: var(--text-dim); max-width: 62ch; margin: 0 auto; }
-
-.resources-section { padding-top: 56px; }
-
-.res-group { margin-bottom: 48px; }
-.res-group:last-child { margin-bottom: 0; }
-.res-group h3 {
-  font-size: 1.1rem;
-  font-weight: 500;
-  margin-bottom: 18px;
-}
-
-.res-list {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-  gap: 10px 24px;
-}
-
-.res-list li {
-  padding: 10px 0;
-  border-bottom: 1px solid var(--border);
-  font-size: 0.92rem;
-  color: var(--text-dim);
-}
-
 /* ---------- Responsive ---------- */
 @media (max-width: 860px) {
   .stats-grid { grid-template-columns: 1fr; gap: 32px; }

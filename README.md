@@ -1,7 +1,7 @@
 # Elazion — elazionmusic.com
 
 Rebuild of the Elazion artist website. Plain HTML/CSS/JS — no build step, no framework,
-no dependencies. Three pages: Home, Music (full catalog), Resources (gear & books).
+no dependencies. Two pages: Home, Music (full catalog).
 No blog, no contact form (booking/promo emails only).
 
 ## Project structure
@@ -9,7 +9,6 @@ No blog, no contact form (booking/promo emails only).
 ```
 index.html          Home — hero, streaming stats, bio, favorite projects, podcast/mix-master CTAs
 music.html           Full discography grid (data lives in script.js, CATALOG array)
-resources.html       Gear + book recommendations
 styles.css            All styling
 script.js             Mobile nav toggle, shared footer, catalog grid rendering
 assets/               Images (brand assets pulled from the current live site)
@@ -32,7 +31,6 @@ Then open http://localhost:8765
 - **Catalog / discography**: edit the `CATALOG` array at the top of [script.js](script.js) —
   each entry is `{ title, img, url }`. Cover art lives in `assets/catalog/`.
 - **Stats, bio, featured projects**: edit directly in [index.html](index.html).
-- **Gear & book lists**: edit directly in [resources.html](resources.html).
 - **Colors/fonts/spacing**: CSS custom properties at the top of [styles.css](styles.css)
   (`:root { --bg, --accent, ... }`).
 
