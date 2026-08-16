@@ -75,9 +75,9 @@ over HTTPS automatically.
 
 ## Notes
 
-- The hero shows a static photo, not a video — the original site's hero video was served
-  from Squarespace's video host and couldn't be pulled down. Drop an `.mp4`/`.webm` into
-  `assets/` and swap the `<img>` inside `.hero-media-frame` for a `<video>` tag if you want it back.
+- The hero embeds the course trailer straight from YouTube (`.hero-media-frame` iframe in
+  [index.html](index.html)) rather than self-hosting a video file. To swap the video, change
+  the `VeVqKtEB45k` id in the iframe `src` to a different YouTube video id.
 - Design (colors, fonts, layout) matches the live elazionmusic.com as closely as a static
   rebuild reasonably can: white body sections, black header/footer/bio/projects bands,
   Poppins font, and the same teal (`#1095b3`) accent used for buttons.
