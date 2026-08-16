@@ -59,7 +59,7 @@ var CATALOG = [
   { title: "Maui Sam & Elazion – More Than Paradise", img: "09-more-than-paradise", url: "https://open.spotify.com/track/43M4lXjxNuHJfiz81XMmGq?si=917ab6ad1ab14afe" },
   { title: "Foldes & Elazion – Good With the Bad", img: "10-good-with-the-bad", url: "https://open.spotify.com/track/5U2SHRyDdAKun1GeeHUtQe?si=70d579e817384321" },
   { title: "Maui Sam & Elazion – Leave This Place", img: "11-leave-this-place", url: "https://found.ee/elazionmauisam_leavethisplace" },
-  { title: "Elazion & Brent Betit – Sugar We're Going Down", img: "12-sugar-were-going-down", url: "https://fanlink.to/sugarcover" },
+  { title: "Elazion & Brent Betit – Sugar We're Going Down", img: "12-sugar-were-going-down", url: "https://open.spotify.com/track/5xAcDIpJtRwF9n225KFAKA?si=2ce311d1d49f4ab0" },
   { title: "Elazion & Brent Betit – Overdose", img: "13-overdose", url: "https://open.spotify.com/track/2Ig9j0LrB5eYmX0HWEer9S?si=093510eeb9134d51" },
   { title: "Nicholas Jay, Elazion & Dread MC – Silent", img: "14-silent", url: "https://fanlink.to/NJ-Silent" },
   { title: "Elazion – Lost EP", img: "15-lost-ep", url: "https://ffm.to/elazion-lost" },
