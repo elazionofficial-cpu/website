@@ -42,6 +42,8 @@
 
 // Music catalog data + render
 var CATALOG = [
+  { title: "Pineo & Loeb x Elazion x Britt – Too Close", img: "39-too-close.jpg", url: "https://open.spotify.com/track/5aDN20tPitRA5rycfZpdMz?si=ed84af53d9974849" },
+  { title: "Elazion – Wanna Be Where You Are", img: "40-wanna-be-where-you-are.jpg", url: "https://open.spotify.com/track/7sQygx0voDs9WaPQpAWvoG?si=d42f3d573ffd4b2e" },
   { title: "Elazion – Sanctuary", img: "35-sanctuary", url: "https://enormousvision.lnk.to/Sanctuary" },
   { title: "Elazion & Zextone – Even", img: "36-even", url: "https://open.spotify.com/track/1tOnsOtPQpr9QxKpsSH2Vz" },
   { title: "Elazion, Roamy & Okafuwa – Bad Influence", img: "37-bad-influence", url: "https://vyd.co/ElazionRoamyOkafuwa_BadInfluence" },
@@ -85,8 +87,9 @@ var CATALOG = [
   var grid = document.getElementById('catalog-grid');
   if (!grid) return;
   var html = CATALOG.map(function (track) {
+    var file = track.img.indexOf('.') > -1 ? track.img : track.img + '.webp';
     return '<a class="catalog-item" href="' + track.url + '" target="_blank" rel="noopener">' +
-      '<img src="assets/catalog/' + track.img + '.webp" alt="' + track.title + '" loading="lazy">' +
+      '<img src="assets/catalog/' + file + '" alt="' + track.title + '" loading="lazy">' +
       '<span class="catalog-caption">' + track.title + '</span>' +
       '</a>';
   }).join('');
